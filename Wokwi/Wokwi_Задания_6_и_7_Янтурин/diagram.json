@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "author": "Aygiz Yanturin",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": -146, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-ntc-temperature-sensor",
+      "id": "ntc1",
+      "top": 233,
+      "left": -10.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": 73.02,
+      "left": 336.56,
+      "attrs": { "common": "anode", "digits": "2", "colon": "" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -109,
+      "left": 211.2,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "servo1:V+", "uno:5V", "green", [ "h-9.6", "v288.1", "h172.8" ] ],
+    [ "servo1:GND", "uno:GND.1", "black", [ "h-19.2", "v28.8", "h134.4" ] ],
+    [ "servo1:PWM", "uno:9", "green", [ "h0", "v19.4", "h163.2" ] ],
+    [ "ntc1:OUT", "uno:A0", "green", [ "h86.4", "v-38.5" ] ],
+    [ "ntc1:VCC", "uno:5V", "red", [ "h0" ] ],
+    [ "ntc1:GND", "uno:GND.2", "black", [ "h0" ] ],
+    [ "btn1:1.l", "uno:2", "green", [ "h-9.6", "v28.8", "h38.4", "v9.6" ] ],
+    [ "sevseg1:COM.1", "uno:5V", "green", [ "h0", "v67.2", "h-211.2" ] ],
+    [ "sevseg1:COM.2", "uno:10", "green", [ "h-9.6", "v-95.16", "h-201.6" ] ],
+    [ "sevseg1:A", "uno:3", "green", [ "v-76.8", "h-144" ] ],
+    [ "sevseg1:B", "uno:4", "green", [ "v-86.4", "h-153.6" ] ],
+    [ "sevseg1:C", "uno:5", "green", [ "v8.76", "h-38.4", "v-172.8", "h-115.2" ] ],
+    [ "sevseg1:D", "uno:6", "green", [ "v18.36", "h-76.8", "v-192", "h-115.2" ] ],
+    [ "sevseg1:E", "uno:7", "green", [ "v27.96", "h-76.8", "v-211.2", "h-115.2" ] ],
+    [ "sevseg1:F", "uno:8", "green", [ "v-96", "h-230.4" ] ],
+    [ "sevseg1:G", "uno:12", "green", [ "h0", "v37.56", "h-105.6", "v-230.4", "h-163.2" ] ],
+    [ "sevseg1:DIG1", "uno:A1", "green", [ "v-9.6", "h57.6", "v144", "h-220.8" ] ],
+    [ "sevseg1:DIG2", "uno:A2", "green", [ "v-19.2", "h57.6", "v163.2", "h-230.4" ] ],
+    [ "btn1:2.r", "uno:GND.3", "green", [ "h9.8", "v307.4", "h-96" ] ]
+  ],
+  "dependencies": {}
+}

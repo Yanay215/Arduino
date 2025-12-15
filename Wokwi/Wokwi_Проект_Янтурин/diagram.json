@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "author": "Aygiz Yanturin",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 48.6, "left": -10.2, "attrs": {} },
+    {
+      "type": "board-ssd1306",
+      "id": "oled1",
+      "top": 271.94,
+      "left": 125.03,
+      "attrs": { "i2cAddress": "0x3c" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 361.4,
+      "left": 144,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": 399.8,
+      "left": 105.6,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": 438.2,
+      "left": 144,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn4",
+      "top": 399.8,
+      "left": 182.4,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "oled1:GND", "uno:GND.3", "black", [ "v-28.8", "h9.6" ] ],
+    [ "oled1:SCL", "uno:A5", "green", [ "v-9.6", "h0.3" ] ],
+    [ "oled1:SDA", "uno:A4", "green", [ "v-19.2", "h48.07" ] ],
+    [ "oled1:VCC", "uno:5V", "red", [ "v-28.8", "h-28.65" ] ],
+    [ "btn1:1.l", "uno:GND.1", "green", [ "h-153.6", "v-336", "h9.6" ] ],
+    [ "btn2:1.l", "uno:GND.1", "green", [ "h-115.2", "v-374.4", "h105.6" ] ],
+    [ "btn4:1.l", "uno:GND.1", "green", [ "h-192", "v-374.4", "h105.6" ] ],
+    [ "btn3:1.l", "uno:GND.1", "green", [ "h-153.6", "v-412.8", "h115.2" ] ],
+    [ "btn1:2.r", "uno:2", "green", [ "h86.6", "v-355", "h-76.8" ] ],
+    [ "btn2:2.r", "uno:3", "green", [ "h125", "v-393.4", "h-9.6" ] ],
+    [ "btn4:2.r", "uno:4", "green", [ "h48.2", "v-393.4", "h-19.2" ] ],
+    [ "btn3:2.r", "uno:5", "green", [ "h86.6", "v-431.8", "h-19.2" ] ]
+  ],
+  "dependencies": {}
+}
